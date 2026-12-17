@@ -115,6 +115,8 @@ The installed sprite passed v2 dimensions/layout, transparency, and independent 
 
 ## Credits and rights
 
+The maintainer confirms that Evgeniy Vovney authorized the use of his likeness for this character and that the rights holders authorized the use of the reference photographs to create the published artwork. To the best of the maintainer’s knowledge, this use complies with the agreed terms and infringes no copyright, likeness, privacy or other third-party rights. These permissions do not authorize others to reuse the likeness or photographs.
+
 Vovney is a fictional character inspired by a real person. His lines and reactions satirize the everyday frustrations of software deployment. They are invented for the character and should not be attributed to the person who inspired him. The humor is intended to be free of discrimination and personal insult.
 
 See [CREDITS.md](CREDITS.md). No blanket license applies to the artwork or package. Publishing a repository does not itself grant an open-source license or rights to the real person's likeness. The original supplied photographs and memes are not redistributed here.

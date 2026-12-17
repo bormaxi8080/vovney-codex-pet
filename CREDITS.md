@@ -1,5 +1,7 @@
 # Credits and provenance
 
+The maintainer confirms that Evgeniy Vovney authorized the use of his likeness for this character and that the rights holders authorized the use of the reference photographs to create the published artwork. To the best of the maintainer’s knowledge, this use complies with the agreed terms and infringes no copyright, likeness, privacy or other third-party rights. These permissions do not authorize others to reuse the likeness or photographs.
+
 - Character concept and reference material: supplied by the project requester.
 - Intended inspiration: Evgeniy Vovney (Евгений Вовней), as identified in the creative brief and corroborated by public name/career sources. This is not an identity determination made from a face image.
 - Artwork: generated with OpenAI ImageGen, with deterministic frame extraction, atlas assembly, transparency cleanup and visual review through the hatch-pet workflow.
