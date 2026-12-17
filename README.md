@@ -115,6 +115,8 @@ The installed sprite passed v2 dimensions/layout, transparency, and independent 
 
 ## Credits and rights
 
+Vovney is a fictional character inspired by a real person. His lines and reactions satirize the everyday frustrations of software deployment. They are invented for the character and should not be attributed to the person who inspired him. The humor is intended to be free of discrimination and personal insult.
+
 See [CREDITS.md](CREDITS.md). No blanket license applies to the artwork or package. Publishing a repository does not itself grant an open-source license or rights to the real person's likeness. The original supplied photographs and memes are not redistributed here.
 
 The [MIT License](scripts/LICENSE) covers only the shell installer in `scripts/`. It grants no rights to the character, name, likeness, sprite sheet, previews or other artwork.

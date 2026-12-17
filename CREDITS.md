@@ -7,6 +7,10 @@
 - Original reference photographs and memes: used for visual guidance; not included in this distribution.
 - The installer's shell code and English documentation were prepared for this repository. Only the installer is released under the [MIT License](scripts/LICENSE). Artwork and documentation are outside this grant.
 
+## Satire and respect for others
+
+The character’s skeptical attitude and dialogue are fictional. The satire concerns workplace situations and technology trends. It expresses no judgment about any individual’s actual beliefs or professional ability. The creator intends no offense or discrimination and believes the artwork respects the copyrights of others.
+
 ## Sources consulted on September 7, 2026
 
 1. [Evgeniy Vovney — public LinkedIn profile](https://kz.linkedin.com/in/evgeniy-vovney): public profile title lists VK; direct retrieval may require sign-in.
