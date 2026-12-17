@@ -115,4 +115,6 @@ The installed sprite passed v2 dimensions/layout, transparency, and independent 
 
 ## Credits and rights
 
-See [CREDITS.md](CREDITS.md). No open-source license has been selected for this package. Publishing a repository does not itself grant an open-source license or rights to the real person's likeness. The original supplied photographs and memes are not redistributed here.
+See [CREDITS.md](CREDITS.md). No blanket license applies to the artwork or package. Publishing a repository does not itself grant an open-source license or rights to the real person's likeness. The original supplied photographs and memes are not redistributed here.
+
+The [MIT License](scripts/LICENSE) covers only the shell installer in `scripts/`. It grants no rights to the character, name, likeness, sprite sheet, previews or other artwork.

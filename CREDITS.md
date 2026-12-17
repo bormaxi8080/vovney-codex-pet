@@ -5,7 +5,7 @@
 - Artwork: generated with OpenAI ImageGen, with deterministic frame extraction, atlas assembly, transparency cleanup and visual review through the hatch-pet workflow.
 - Character styling: bald head, black rectangular glasses, gray beard, black coat, exaggerated expressions and miniature proportions.
 - Original reference photographs and memes: used for visual guidance; not included in this distribution.
-- The installer's shell code and English documentation were prepared for this repository. No license has been assigned; the repository owner can add an appropriate license before distribution under open-source terms.
+- The installer's shell code and English documentation were prepared for this repository. Only the installer is released under the [MIT License](scripts/LICENSE). Artwork and documentation are outside this grant.
 
 ## Sources consulted on September 7, 2026
 
